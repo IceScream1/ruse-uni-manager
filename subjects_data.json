@@ -1,0 +1,242 @@
+{
+    "киберсигурност и защита на данните": {
+        "prof": "Бояна Иванова",
+        "email": "bivanova@uni-ruse.bg",
+        "passed": false,
+        "emailed": true
+    },
+    "изкуствен интелект": {
+        "prof": "доц. д-р Десислава Атанасова",
+        "email": "datanasova@uni-ruse.bg",
+        "passed": false,
+        "emailed": true
+    },
+    "интернет технологии": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": false,
+        "emailed": false
+    },
+    "комуникативни умения": {
+        "prof": "Елеонора Иванова",
+        "email": "eivanova@uni-ruse.bg",
+        "passed": false,
+        "emailed": false
+    },
+    "изследване на операциите": {
+        "prof": "Стефка Караколева",
+        "email": "skarakoleva@uni-ruse.bg",
+        "passed": false,
+        "emailed": true
+    },
+    "компютърни мрежи и комуникации": {
+        "prof": "Георги Георгиев",
+        "email": "gdgeorgiev@uni-ruse.bg",
+        "passed": false,
+        "emailed": true
+    },
+    "непроцедурно програмиране": {
+        "prof": "доц. д-р Десислава Атанасова",
+        "email": "datanasova@uni-ruse.bg",
+        "passed": false,
+        "emailed": true
+    },
+    "тестване на софтуер": {
+        "prof": "Методи Димитров",
+        "email": "mdimitrov@uni-ruse.bg",
+        "passed": false,
+        "emailed": true
+    },
+    "бази от данни": {
+        "prof": "доц. д-р Десислава Баева",
+        "email": "dbaeva@uni-ruse.bg",
+        "passed": false,
+        "emailed": false
+    },
+    "основи на софтуерното инженерство": {
+        "prof": "Пламенка Христова",
+        "email": "phristova@uni-ruse.bg",
+        "passed": false,
+        "emailed": true
+    },
+    "математичен анализ": {
+        "prof": "Антоанета Михова",
+        "email": "amihova@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "компютърни архитектури": {
+        "prof": "Милен Луканчевски",
+        "email": "mloukantchevsky@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "дискретни структури": {
+        "prof": "Тихомир Гюлов",
+        "email": "tgulov@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "проектиране на човекомашинен интерфейс": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "облачни технологии": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "верификация и валидиране на софтуер": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "практикум интернет технологии": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "вероятности и статистика": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "web дизайн и мултимедийни технологии": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "практикум по бази от данни": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "компонентно ориентирано програмиране": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "компютърна графика": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "проектиране и анализ на алгоритми": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "анализ на софтуерните изисквания и спецификации": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "практикум по компютърни мрежи и комуникации": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "моделиране и анализ на софтуер": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "физическо възпитание и спорт": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "структури от данни и програмиране": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "компътерен английски език": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "числени методи - 1": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "операционни системи": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "теория на кодирането": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "математичен анализ ii": {
+        "prof": "доц. д-р Антоанета Михова",
+        "email": "amihova@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "английски език ii": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "обектно-ориентирано програмиране": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "математичен анализ - 1": {
+        "prof": "доц. д-р Антоанета Михова",
+        "email": "amihova@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "въведение в информатиката": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "английски език i": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "увод в програмирането": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    },
+    "линейна алгебра и геометрия": {
+        "prof": "TBD",
+        "email": "TBD@uni-ruse.bg",
+        "passed": true,
+        "emailed": false
+    }
+}
